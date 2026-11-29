@@ -1,0 +1,20 @@
+replicaCount: 2
+
+image:
+  repository: devopsbootcampa/k8s-pulse
+  tag: "v5"
+  pullPolicy: IfNotPresent
+
+config:
+  appEnv: "production"
+  appBanner: "Welcome to k8s-pulse via Helm (Prod)!"
+  redisHost: "redis-service"
+
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 3000
+
+ingress:
+  enabled: true
+  host: "pulse.local"
