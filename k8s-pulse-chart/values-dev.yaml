@@ -2,7 +2,7 @@ replicaCount: 1
 
 config:
   appEnv: "development"
-  appBanner: "Welcome to k8s-pulse via Helm (Dev)!"
+  appBanner: "Deployed automatically via GitHub Actions CI/CD!"
 
 ingress:
   enabled: true
